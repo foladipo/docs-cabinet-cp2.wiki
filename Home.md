@@ -1,1 +1,1 @@
-Welcome to the docs-cabinet-cp2 wiki!
+Welcome to Docs Cabinet's wiki!
